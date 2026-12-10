@@ -291,3 +291,11 @@
 .guide-section li{padding-left:2px;color:#aebdca;font-size:12px;line-height:1.55}
 .guide-popup>.primary-btn{flex:0 0 auto;align-self:flex-end;margin-top:10px;min-width:100px}
 @media(max-width:650px){.guide-help-btn{align-self:flex-start;padding:8px 10px;font-size:9px}.guide-popup{padding:21px 17px 17px;max-height:86vh}.guide-section{padding:11px 12px}.guide-section li{font-size:11px}}
+
+/* v34: touch-first Team Sheet selection and swapping */
+.team-sheet-instructions{font-size:10px;line-height:1.4;max-width:360px}
+.team-player-selectable{cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation;transition:border-color .15s ease,box-shadow .15s ease,background .15s ease}
+.team-player-selectable.selected-team-player{border-color:var(--accent)!important;box-shadow:0 0 0 2px color-mix(in srgb,var(--accent) 65%,transparent),0 0 16px color-mix(in srgb,var(--accent) 25%,transparent)!important;background:#26351f!important;position:relative;z-index:4}
+.team-player-selectable.selected-team-player:after{content:'SELECTED';display:block;margin-top:5px;color:var(--accent);font-size:8px;font-weight:800;letter-spacing:.12em;text-align:center}
+.lineup-slot.team-player-selectable.selected-team-player .court-player-token{border-color:var(--accent);background:#1b382d}
+@media(max-width:650px){.team-sheet-instructions{display:block;flex-basis:100%;max-width:none;font-size:11px;padding:4px 0}.court-roster-card{min-height:58px;padding:11px 10px}.lineup-slot.team-player-selectable,.court-roster-card.team-player-selectable{touch-action:manipulation}}

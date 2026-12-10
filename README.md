@@ -16,7 +16,7 @@ The career runs for three seasons. Each season uses a five-team single round-rob
 
 - The HKUST squad contains 15 players: 7 starters, 5 substitutes and 3 reserves. Matchday substitutions are unlimited.
 - Player records include Shooting (SHO), Passing, Defending, Tactical Awareness, Stamina, OVR, Potential, fitness, form, preferred positions and preferred roles.
-- Squad numbers and player roles can be adjusted in the game. Internal player IDs are maintained by the game and are not shown in the interface.
+- Squad numbers and player roles can be adjusted in the game. On the Team Sheet, tap one player and then another to exchange court positions or squad groups; desktop drag-and-drop is also supported. Internal player IDs are maintained by the game and are not shown in the interface.
 - Team Sheet settings are restored after each match; match fitness, development and match statistics carry forward.
 - Match Centre includes Quick Sim and a controllable Match Deep Dive. Match simulation uses three alternating attacking possessions per minute, with both teams receiving an even share over time. Opponent teams use rotating 12-player squads.
 - Player development, form, season records and a three-season career summary are retained.
