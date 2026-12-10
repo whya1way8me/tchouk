@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Tchoukball Manager — manage the HKUST squad, tactics, training and three-season competition career."><meta name="theme-color" content="#101a26">
+<title>Tchoukball Manager (HKUST ver.)</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-shell">
+<aside class="sidebar">
+  <div class="brand"><div class="brand-mark">T</div><div><strong>TCHOUKBALL</strong><span>MANAGER · HKUST VER.</span></div></div>
+  <div class="nav-label">MANAGEMENT</div>
+  <nav id="main-nav">
+    <button class="nav-item active" data-page="dashboard"><span>▦</span>Dashboard</button>
+    <button class="nav-item" data-page="squad"><span>♟</span>Squad Hub</button>
+    <button class="nav-item" data-page="tactics"><span>⌗</span>Team Sheet</button>
+    <button class="nav-item" data-page="training"><span>↗</span>Training Centre</button>
+    <button class="nav-item" data-page="scouting"><span>◎</span>Opponent Scouting</button>
+    <button class="nav-item" data-page="league"><span>▤</span>League &amp; Fixtures</button>
+    <button class="nav-item" data-page="match"><span>◉</span>Match Centre</button>
+  </nav>
+  <div class="sidebar-bottom"><div class="season-chip"><span class="live-dot"></span><div><strong>2026–27 SEASON</strong><small>Pre-season · Week 1</small></div></div><button id="reset-save" class="quiet-button">↻ Reset career</button></div>
+</aside>
+<main class="main">
+  <header class="topbar"><div class="page-heading" id="page-title">Dashboard</div></header>
+  <div id="page-content" class="content"></div>
+</main>
+</div>
+<div id="modal-root"></div><div id="toast" class="toast" role="status"></div>
+<script src="data.js"></script><script src="app.js"></script>
+</body></html>
