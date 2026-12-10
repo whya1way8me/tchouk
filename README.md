@@ -54,3 +54,9 @@ This is a client-side, single-player game. It does not provide online multiplaye
 
 ## v36 mobile Team Sheet interaction fix
 Player selection now uses the browser's native click activation on touch devices. The previous custom pointerdown/pointerup handler has been removed to avoid suppressing the synthesized click on some mobile browsers. Desktop drag-and-drop remains available.
+
+
+## Final navigation update
+- Match Centre is now the default landing page and the first navigation item.
+- The former Dashboard overview has been consolidated into Match Centre with the next fixture, squad overview, management shortcuts, league position and recent result.
+- Reset Career is displayed in the top bar so it remains visible on narrow mobile portrait screens. The existing confirmation prompt and save-reset behaviour are unchanged.

@@ -306,3 +306,37 @@
 /* v36: use the browser's native click activation for touch selection; avoid pointerup cancellation. */
 .team-player-selectable{ -webkit-tap-highlight-color:transparent; }
 @media(max-width:650px){.team-player-selectable{touch-action:manipulation!important}}
+
+
+/* Final navigation and mobile accessibility update */
+.topbar{gap:14px}
+.reset-career-btn{flex:0 0 auto;min-height:40px;padding:9px 13px;border:1px solid #4a3940;border-radius:8px;background:#241d25;color:#efb1b1;font:700 10px 'DM Sans';letter-spacing:.03em;cursor:pointer}
+.reset-career-btn:hover{border-color:#bd7777;background:#302127;color:#ffd0d0}
+.match-nav-item{order:-1}
+.match-next-card{margin-bottom:15px}
+.match-options .card{padding:15px}
+.match-options .primary-btn{min-height:42px}
+.match-overview-stats{margin-bottom:15px}
+.shortcut-list{display:grid;gap:7px}
+.shortcut-row{width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px;background:#182431;border:1px solid #2a3948;border-radius:9px;color:var(--text);text-align:left;cursor:pointer}
+.shortcut-row:hover{border-color:#617a45;background:#1b2a32}
+.shortcut-row b,.shortcut-row small{display:block}
+.shortcut-row b{font-size:11px}
+.shortcut-row small{margin-top:4px;color:var(--muted);font-size:9px;line-height:1.4}
+.shortcut-row>strong{flex:0 0 auto;color:var(--accent);font-size:9px}
+.recent-result{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:16px 0 20px}
+.recent-result b{font-size:11px}
+.recent-result strong{font:700 20px 'Space Grotesk';color:var(--accent)}
+.recent-result small{font-size:9px;color:var(--muted)}
+@media(max-width:650px){
+  .topbar{height:58px;padding:0 11px;justify-content:space-between}
+  .page-heading{font-size:18px;min-width:0}
+  .reset-career-btn{min-height:40px;padding:9px 11px;font-size:10px;white-space:nowrap}
+  .sidebar{padding-bottom:8px}
+  .match-nav-item{background:#1d2b37;color:var(--accent);border:1px solid #3b5130}
+  .match-options{grid-template-columns:1fr;gap:9px}
+  .match-options .card{padding:13px}
+  .match-overview-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .shortcut-row{min-height:58px;padding:11px}
+  .recent-result{flex-wrap:wrap}
+}
