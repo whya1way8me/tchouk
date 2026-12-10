@@ -301,4 +301,8 @@
 @media(max-width:650px){.team-sheet-instructions{display:block;flex-basis:100%;max-width:none;font-size:11px;padding:4px 0}.court-roster-card{min-height:58px;padding:11px 10px}.lineup-slot.team-player-selectable,.court-roster-card.team-player-selectable{touch-action:manipulation}}
 
 /* v35: reliable touch pointer selection on mobile Team Sheet */
-@media(max-width:650px){.team-player-selectable{touch-action:pan-y;user-select:none;-webkit-user-select:none}.lineup-slot.team-player-selectable,.court-roster-card.team-player-selectable{cursor:pointer}.team-player-selectable.selected-team-player{outline:2px solid var(--accent);outline-offset:2px}}
+@media(max-width:650px){.team-player-selectable{touch-action:manipulation;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}.lineup-slot.team-player-selectable,.court-roster-card.team-player-selectable{cursor:pointer}.team-player-selectable.selected-team-player{outline:2px solid var(--accent);outline-offset:2px}}
+
+/* v36: use the browser's native click activation for touch selection; avoid pointerup cancellation. */
+.team-player-selectable{ -webkit-tap-highlight-color:transparent; }
+@media(max-width:650px){.team-player-selectable{touch-action:manipulation!important}}

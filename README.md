@@ -50,3 +50,7 @@ This is a client-side, single-player game. It does not provide online multiplaye
 - Uses touch pointer events for deliberate taps on court slots and squad cards, with movement tolerance to avoid triggering swaps while scrolling.
 - Prevents duplicate handling of the synthetic click after a touch.
 - Keeps desktop drag-and-drop behavior and the same lineup/squad swap rules.
+
+
+## v36 mobile Team Sheet interaction fix
+Player selection now uses the browser's native click activation on touch devices. The previous custom pointerdown/pointerup handler has been removed to avoid suppressing the synthesized click on some mobile browsers. Desktop drag-and-drop remains available.
