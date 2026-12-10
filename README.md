@@ -43,3 +43,10 @@ Career summaries count the HKUST league and knockout matches; a championship is 
 ## Notes
 
 This is a client-side, single-player game. It does not provide online multiplayer, cloud saves, user accounts, transfers or a live connection to external league data. Google Fonts are requested from Google when internet access is available; the game logic and assets are otherwise included in this folder.
+
+
+## v35 mobile Team Sheet interaction fix
+
+- Uses touch pointer events for deliberate taps on court slots and squad cards, with movement tolerance to avoid triggering swaps while scrolling.
+- Prevents duplicate handling of the synthetic click after a touch.
+- Keeps desktop drag-and-drop behavior and the same lineup/squad swap rules.
